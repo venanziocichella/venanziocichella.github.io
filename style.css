@@ -211,3 +211,6 @@ ul.grants .when { color: var(--muted); font-variant-numeric: tabular-nums; white
 @media (max-width: 520px) { ul.grants li { grid-template-columns: 1fr; gap: .1rem; } }
 .samerow { display: flex; gap: .75rem; align-items: flex-start; }
 .samerow img { min-width: 0; width: 100%; height: auto; }
+
+/* Lab logo */
+.lab-logo { display: block; width: 100%; max-width: 340px; height: auto; margin: .5rem 0 1rem; }
